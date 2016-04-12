@@ -6,3 +6,5 @@ Welcome to MomoKO's wiki!
     * [Getting Started](https://github.com/jjon-saxton/momoko-cms/wiki/2.0:-Getting-Started)
     * [Upgrading](https://github.com/jjon-saxton/momoko-cms/wiki/2.0:-Upgrading)
     * [Writing and Addin](https://github.com/jjon-saxton/momoko-cms/wiki/2.0:-Writing-and-Addin)
+* MomoKO 2.1
+    * [Upgrading](https://github.com/jjon-saxton/momoko-cms/wiki/2.1:-Upgrading)
